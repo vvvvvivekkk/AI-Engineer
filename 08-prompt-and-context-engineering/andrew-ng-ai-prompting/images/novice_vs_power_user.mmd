@@ -1,0 +1,17 @@
+flowchart LR
+  subgraph N[AI novice]
+    N1[Easy questions, like a search box]
+    N2[Short prompt, hopes AI fills gaps]
+    N3[Hints at the answer it wants]
+    N4[Asks for the final text at once]
+  end
+  subgraph P[AI power user]
+    P1[Hard questions + time to think]
+    P2[Rich context: files, notes, images]
+    P3[Neutral question + rubric]
+    P4[Outline, critique, then draft]
+  end
+  N1 --> P1
+  N2 --> P2
+  N3 --> P3
+  N4 --> P4
