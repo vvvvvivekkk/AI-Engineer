@@ -1,0 +1,6 @@
+flowchart LR
+  P[Starting prompt] --> G[Generate candidate prompts]
+  G --> E[Score each on TRAIN set with your metric]
+  E --> K[Keep the best]
+  K --> G
+  K --> F[Final check on held-out TEST set]

@@ -1,0 +1,14 @@
+flowchart LR
+  A[Tool definitions] --> B[System prompt]
+  B --> C[Few-shot examples]
+  C --> D[Retrieved docs]
+  D --> E[User question]
+  subgraph cached[Same every call: CACHED, about 0.1x price]
+    A
+    B
+    C
+  end
+  subgraph fresh[Changes every call: full price]
+    D
+    E
+  end

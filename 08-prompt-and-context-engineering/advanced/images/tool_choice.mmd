@@ -1,0 +1,8 @@
+flowchart LR
+  Q[User request] --> M((Model))
+  N[Tool names] --> M
+  D[Tool descriptions: what, when, when NOT, params] --> M
+  S[Input schemas + enums] --> M
+  M --> T{Call a tool?}
+  T -- yes --> C[Tool + arguments]
+  T -- no --> R[Text answer]

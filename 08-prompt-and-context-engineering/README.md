@@ -59,6 +59,14 @@
 | [trainer-notes.md](trainer-notes.md) | Session plan, common mistakes, check questions |
 | [resources.md](resources.md) | Curated further reading |
 | `build.py` | Regenerates images, notebooks, slides, Excel and PDFs (`build_notebooks.py` holds notebook content) |
+| [andrew-ng-ai-prompting/](andrew-ng-ai-prompting/) | **Start here (1 h):** everyday "AI novice → power user" habits, based on Andrew Ng's *AI Prompting for Everyone* |
+| [advanced/](advanced/) | **After the main lesson (≈7 h):** reasoning models, prompt caching, tool descriptions, structured outputs vs prefill, DSPy optimisation, multimodal, portability |
+
+## Suggested order
+
+1. `andrew-ng-ai-prompting/` — habits every user needs (no code).
+2. This folder — `concepts.md` and notebooks 01–04 (developer fundamentals).
+3. `advanced/` — production skills (notebook 05).
 
 ## A note on the offline model
 
